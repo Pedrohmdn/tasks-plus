@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-roboto);
+  --color-background-primary: var(--color-zinc-900);
+  --color-background-secondary: var(--color-slate-50);
+  --color-text-primary: var(--color-zinc-100);
+  --color-text-secondary: var(--color-slate-900);
+}
+
+.home-page {
+  min-height: calc(100vh - 80px);
+}
