@@ -6,6 +6,8 @@
 
 ## 🇧🇷 Português
 
+🚀 **Demo online:** [https://tasks-plus-plum.vercel.app/](https://tasks-plus-plum.vercel.app/)
+
 ### Sobre o projeto
 
 **Tarefas+** é um sistema web para organizar seus estudos e tarefas. O usuário faz login com a conta Google, cadastra tarefas (públicas ou privadas), compartilha o link das tarefas públicas e recebe comentários de outras pessoas. A página inicial exibe estatísticas com o total de tarefas e comentários cadastrados.
@@ -108,6 +110,8 @@ NEXT_PUBLIC_FIREBASE_APP_ID=
 ---
 
 ## 🇺🇸 English
+
+🚀 **Live demo:** [https://tasks-plus-plum.vercel.app/](https://tasks-plus-plum.vercel.app/)
 
 ### About
 

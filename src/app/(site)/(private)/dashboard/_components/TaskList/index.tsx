@@ -73,6 +73,11 @@ export default function TaskList(prop: TaskListProps) {
 
   return (
     <>
+      {tasks.length === 0 && (
+        <span className="font-medium text-lg text-neutral-600 text-center">
+          Você ainda não tem nenhum tarefa registrada
+        </span>
+      )}
       {tasks.map((task) => (
         <article
           className="border-2 border-neutral-400 rounded-lg p-4 flex flex-col gap-3.5 "

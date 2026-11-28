@@ -45,7 +45,13 @@ async function PrivateContent() {
 
 export default function Dashboard() {
   return (
-    <Suspense>
+    <Suspense
+      fallback={
+        <p className="text-center text-lg font-medium">
+          Carregando Dashboard...
+        </p>
+      }
+    >
       <PrivateContent />
     </Suspense>
   );

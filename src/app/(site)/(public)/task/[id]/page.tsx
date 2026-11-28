@@ -67,7 +67,11 @@ async function TaskDetail({ params }: Props) {
 
 export default function Task({ params }: Props) {
   return (
-    <Suspense>
+    <Suspense fallback={
+        <p className="text-center text-lg font-medium">
+          Carregando Tarefa...
+        </p>
+      }>
       <TaskDetail params={params} />
     </Suspense>
   );
